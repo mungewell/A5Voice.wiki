@@ -6,7 +6,11 @@ At noted on the front page: ASM does not endorse this project... now on-wards we
 
 ## A5Voice Segment
 
-This is a section on memory on the keyboard which contains a data structure, along with the sample for the waveforms. The samples are 16bit 2-channel Little Endian, and for each selectable waveform there are 17 individual 'files'. The 16KByte file contains 4096 sample points, and a 'double' waveform (ie 2 cycles).
+This is a section on memory on the keyboard which contains a data structure, along with the sample for the waveforms. The samples are 16bit 2-channel Little Endian, and for each selectable waveform there are 17 individual 'files'.
+
+![Example waveform](https://github.com/mungewell/A5Voice/blob/main/pictures/example_waveform.png)
+
+The 16KByte file contains 4096 sample points, and a 'double' waveform (ie 2 cycles).
 ```
 $ ls -al *_0_*.raw
 -rw-rw-r-- 1 simon simon 16384 Jun 11 13:57 0x000634e0_0_0.raw
