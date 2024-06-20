@@ -1,6 +1,6 @@
 ## Building a pack and installing
 
-Once you have the sound files converted and arranged into the required directory structure. You can build a A5Voice segment, either as a raw '.bin' file or as a complete '.dat' file.
+Using a pre-built (or downloaded) '.bin' you can build a A5Voice segment as a complete '.dat' file.
 
 ```
 C:\Users\simon\Downloads\A5Voice-main-20240615\A5Voice-main>"c:\Program Files\Python312\python.exe" A5Voice.py -h
@@ -34,7 +34,7 @@ Start the tool and click the icon in the top left, select 'pack'.
 
 ![Start tool and select pack](https://github.com/mungewell/A5Voice/blob/main/pictures/pack.png)
 
-The fill in the appropriate data, not order is important - be careful that tool has 'A5Voice' selected **AFTER** you select which keyboard you have.
+The fill in the appropriate data, note order is important - be careful that tool has 'A5Voice' selected **AFTER** you select which keyboard you have.
 
 **Uploading data to the wrong segment will likely brick your keyboard!!**
 
